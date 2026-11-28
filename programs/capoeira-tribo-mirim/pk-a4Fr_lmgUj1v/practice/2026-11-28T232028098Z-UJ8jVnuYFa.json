@@ -1,0 +1,30 @@
+{
+  "program": "capoeira-tribo-mirim",
+  "practice_type": "training-session",
+  "practitioner_public_key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAmvKKj7++sq2d4WeBajdVkS/4LrwacHxbnwzOChmaTM5Mmar4RnHML5br4jPT6S7Aj16EVtNmcwBc9vN7iwbCsb+RIJCRzc8Tj4t2A03ROV2XDrWCE9xiCXzAbg1auYPqfe1W1Oew/l42jQbSf1xDOL/apu2GXEpJk7MrmkDd5ZColWoJsGeimsePhjoCrUKyAcbqc5+H62TbQawPjj2BKvCZI/YxLLN44x/iQw2Wb519F+qdJkENUv9JYUby6L+kygEpKJVzyA7NjGkCHx6tc0+YYhH8DB9RXyq9r3a8mYIhTVpCzsRySMb3RUf88xqIg5oMPf8piMMCdouvdwIcSQIDAQAB",
+  "practitioner_name": "",
+  "slug": "pk-a4Fr_lmgUj1v",
+  "captured_at": "2026-11-28T23:20:28.098Z",
+  "source_url": "https://capoeira.agroverse.shop/roda.html",
+  "payload": {
+    "theme": "roda",
+    "moves_practiced": [],
+    "music_played": [
+      "002",
+      "007",
+      "010",
+      "001",
+      "003",
+      "004"
+    ],
+    "total_practice_minutes": 16
+  },
+  "raw_payload_json": "{\r\n    \"theme\": \"roda\",\r\n    \"moves_practiced\": [],\r\n    \"music_played\": [\r\n      \"002\",\r\n      \"007\",\r\n      \"010\",\r\n      \"001\",\r\n      \"003\",\r\n      \"004\"\r\n    ],\r\n    \"total_practice_minutes\": 16\r\n  }",
+  "digital_signature": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAmvKKj7++sq2d4WeBajdVkS/4LrwacHxbnwzOChmaTM5Mmar4RnHML5br4jPT6S7Aj16EVtNmcwBc9vN7iwbCsb+RIJCRzc8Tj4t2A03ROV2XDrWCE9xiCXzAbg1auYPqfe1W1Oew/l42jQbSf1xDOL/apu2GXEpJk7MrmkDd5ZColWoJsGeimsePhjoCrUKyAcbqc5+H62TbQawPjj2BKvCZI/YxLLN44x/iQw2Wb519F+qdJkENUv9JYUby6L+kygEpKJVzyA7NjGkCHx6tc0+YYhH8DB9RXyq9r3a8mYIhTVpCzsRySMb3RUf88xqIg5oMPf8piMMCdouvdwIcSQIDAQAB",
+  "request_transaction_id": "U+J8jVnuYFacWnlW6/nGGtcmIJRsnowkC3BmonZG079DTN+lwQ0eoBTPmEflirJSiw8ktTRyz/OyiKKmTGvq2xznw328cC8eBn65FGdCh8t99lnkEs7VYh6qExWRPoYLyoIrjstququNxMX2TBMhTQ6x8EceeSGjpzVcg2pRwdQeic0/mLmWBLrZhQfBWR7pFxaB3KhsS+joogWJQZP7VN6q8+DMY52AFPiYHMLRguyfXnkmndNr4ajbhYxlftJ3/fjNFvc0kbvZkABxKC54AzHrQgVw+oc4QOJ80EiIbnsAXA0UR1RedhAq6YbLxNVw9LMghuU6f0PenPtKDIwr5g==",
+  "intake": {
+    "telegram_update_id": "Edgar_20261128232029_3992",
+    "telegram_message_id": "Edgar_20261128232029_3991",
+    "processed_at": "2026-11-28T23:27:30.671Z"
+  }
+}

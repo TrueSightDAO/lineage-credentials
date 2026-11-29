@@ -1,6 +1,6 @@
 # Jeramy Dahl
 
-*DAO Contributor · TrueSight DAO Credential Profile · generated 2026-11-29T04:39:05Z*
+*DAO Contributor · TrueSight DAO Credential Profile · generated 2026-11-29T14:45:31Z*
 
 Jeramy Dahl made one contribution to the Sun Mint project by bringing on an active contributor through the 'Bring Builders' category.
 

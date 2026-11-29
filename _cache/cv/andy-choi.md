@@ -1,6 +1,6 @@
 # Andy Choi
 
-*DAO Contributor · TrueSight DAO Credential Profile · generated 2026-11-28T23:28:03Z*
+*DAO Contributor · TrueSight DAO Credential Profile · generated 2026-11-29T03:25:44Z*
 
 Andy Choi made one contribution to the DAO via the telegram_chatlog project, earning recognition under the '100TDG For every 1 hour of human effort' category.
 

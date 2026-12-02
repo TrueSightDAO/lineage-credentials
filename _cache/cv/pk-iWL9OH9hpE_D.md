@@ -1,13 +1,14 @@
 # pk-iWL9OH9hpE_D
 
-*Practitioner · TrueSight DAO Credential Profile · generated 2026-12-02T07:24:29Z*
+*Practitioner · TrueSight DAO Credential Profile · generated 2026-12-02T15:58:13Z*
 
 ## TrueSight Grounding — Morning Oracle
 
-- Practice sessions logged: **143**
+- Practice sessions logged: **144**
 - Total practice time: **0 minutes**
 
 ### Recent sessions
+- **2026-12-02T15:51:17.977Z** — oracle-consultation (0 min) — [programs/truesight-grounding/pk-iWL9OH9hpE_D/practice/2026-12-02T155117977Z-kaC33UWD2f.json](https://github.com/TrueSightDAO/lineage-credentials/blob/main/programs/truesight-grounding/pk-iWL9OH9hpE_D/practice/2026-12-02T155117977Z-kaC33UWD2f.json)
 - **2026-12-01T15:49:35.777Z** — oracle-consultation (0 min) — [programs/truesight-grounding/pk-iWL9OH9hpE_D/practice/2026-12-01T154935777Z-vFWrhLF3HC.json](https://github.com/TrueSightDAO/lineage-credentials/blob/main/programs/truesight-grounding/pk-iWL9OH9hpE_D/practice/2026-12-01T154935777Z-vFWrhLF3HC.json)
 - **2026-11-30T15:28:58.046Z** — oracle-consultation (0 min) — [programs/truesight-grounding/pk-iWL9OH9hpE_D/practice/2026-11-30T152858046Z-EcmwTZjobT.json](https://github.com/TrueSightDAO/lineage-credentials/blob/main/programs/truesight-grounding/pk-iWL9OH9hpE_D/practice/2026-11-30T152858046Z-EcmwTZjobT.json)
 - **2026-11-29T14:54:00.487Z** — oracle-consultation (0 min) — [programs/truesight-grounding/pk-iWL9OH9hpE_D/practice/2026-11-29T145400487Z-TLV0ReYHNF.json](https://github.com/TrueSightDAO/lineage-credentials/blob/main/programs/truesight-grounding/pk-iWL9OH9hpE_D/practice/2026-11-29T145400487Z-TLV0ReYHNF.json)
@@ -17,7 +18,6 @@
 - **2026-11-25T16:34:18.169Z** — oracle-consultation (0 min) — [programs/truesight-grounding/pk-iWL9OH9hpE_D/practice/2026-11-25T163418169Z-UevppbMWFp.json](https://github.com/TrueSightDAO/lineage-credentials/blob/main/programs/truesight-grounding/pk-iWL9OH9hpE_D/practice/2026-11-25T163418169Z-UevppbMWFp.json)
 - **2026-11-24T13:07:08.896Z** — oracle-consultation (0 min) — [programs/truesight-grounding/pk-iWL9OH9hpE_D/practice/2026-11-24T130708896Z-Yh2rb4wyWa.json](https://github.com/TrueSightDAO/lineage-credentials/blob/main/programs/truesight-grounding/pk-iWL9OH9hpE_D/practice/2026-11-24T130708896Z-Yh2rb4wyWa.json)
 - **2026-11-22T22:43:30.337Z** — oracle-consultation (0 min) — [programs/truesight-grounding/pk-iWL9OH9hpE_D/practice/2026-11-22T224330337Z-EvBJqsHtj4.json](https://github.com/TrueSightDAO/lineage-credentials/blob/main/programs/truesight-grounding/pk-iWL9OH9hpE_D/practice/2026-11-22T224330337Z-EvBJqsHtj4.json)
-- **2026-11-22T03:19:59.309Z** — oracle-consultation (0 min) — [programs/truesight-grounding/pk-iWL9OH9hpE_D/practice/2026-11-22T031959309Z-BS0DD0eJw1.json](https://github.com/TrueSightDAO/lineage-credentials/blob/main/programs/truesight-grounding/pk-iWL9OH9hpE_D/practice/2026-11-22T031959309Z-BS0DD0eJw1.json)
 
 ---
 

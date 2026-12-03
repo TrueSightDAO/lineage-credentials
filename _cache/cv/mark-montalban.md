@@ -1,6 +1,6 @@
 # Mark Montalban
 
-*DAO Contributor · TrueSight DAO Credential Profile · generated 2026-12-03T09:36:26Z*
+*DAO Contributor · TrueSight DAO Credential Profile · generated 2026-12-03T16:18:13Z*
 
 Mark Montalban made two contributions to the TrueSight DAO in December 2021.
 

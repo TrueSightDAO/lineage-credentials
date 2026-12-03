@@ -1,6 +1,6 @@
 # pk-_p4LmoQpuPi5
 
-*Practitioner · TrueSight DAO Credential Profile · generated 2026-12-03T03:25:46Z*
+*Practitioner · TrueSight DAO Credential Profile · generated 2026-12-03T09:36:26Z*
 
 ## Capoeira — Tribo Bahia Mirim
 

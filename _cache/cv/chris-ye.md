@@ -1,6 +1,6 @@
 # Chris Ye
 
-*DAO Contributor · TrueSight DAO Credential Profile · generated 2026-12-02T15:58:13Z*
+*DAO Contributor · TrueSight DAO Credential Profile · generated 2026-12-03T03:25:46Z*
 
 Chris Ye contributed to the DAO with one effort in the Build Game category. He oversaw an entire marketing messaging campaign in July 2022.
 

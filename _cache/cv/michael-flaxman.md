@@ -1,6 +1,6 @@
 # Michael Flaxman
 
-*DAO Contributor · TrueSight DAO Credential Profile · generated 2026-12-06T03:25:45Z*
+*DAO Contributor · TrueSight DAO Credential Profile · generated 2026-12-06T09:39:59Z*
 
 Michael Flaxman made one contribution to the TrueSight DAO on September 3, 2021.
 

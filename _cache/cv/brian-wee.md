@@ -1,6 +1,6 @@
 # Brian Wee
 
-*DAO Contributor · TrueSight DAO Credential Profile · generated 2026-12-06T09:39:59Z*
+*DAO Contributor · TrueSight DAO Credential Profile · generated 2026-12-06T16:07:55Z*
 
 Brian Wee made two contributions to the TrueSight DAO on March 4, 2022.
 

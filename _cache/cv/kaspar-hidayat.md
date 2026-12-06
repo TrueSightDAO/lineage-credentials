@@ -1,6 +1,6 @@
 # Kaspar Hidayat
 
-*DAO Contributor · TrueSight DAO Credential Profile · generated 2026-12-06T09:39:59Z*
+*DAO Contributor · TrueSight DAO Credential Profile · generated 2026-12-06T16:07:55Z*
 
 Kaspar Hidayat made two contributions to the TrueSight DAO on a single day in February 2022.
 

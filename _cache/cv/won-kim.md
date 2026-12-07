@@ -1,6 +1,6 @@
 # Won Kim
 
-*DAO Contributor · TrueSight DAO Credential Profile · generated 2026-12-07T03:25:41Z*
+*DAO Contributor · TrueSight DAO Credential Profile · generated 2026-12-07T10:45:05Z*
 
 Won Kim made one contribution to the TrueSight DAO on January 30, 2022.
 

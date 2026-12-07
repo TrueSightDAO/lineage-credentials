@@ -1,0 +1,34 @@
+{
+  "program": "truesight-grounding",
+  "practice_type": "oracle-consultation",
+  "practitioner_public_key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA0sfJ5LymHHnpZRvzmaW183mO0Mj+RNMSDgPsw/1PdJUFHm5QS2n8lVJwALHnPcc9HIupyX99SYooWKlmQFLj+D5HK2aXEMu0PnbKFTEA9NDB3k+SszGYHIwf4M/0bd1uxX602ynprq237HdCxOzcbYjgAKWefEpeOEZxC009PSjIMgUEGf6q6tOgOZpzopCu4FBOL5uu/3vgg4VYANA3Sp2dqLu+WOQlULRsBlQ2kTqE2hpKQpzzhXFcqlE8X1VCo+0FXqjUfx+tgKWlWg7mZkUPaLLopTcdLfxv7tG5AyAw0++HqKqZTgMvHx7B+Ug6JKnumBoYCRucuSyWtA1q5wIDAQAB",
+  "practitioner_name": "",
+  "slug": "pk-iWL9OH9hpE_D",
+  "captured_at": "2026-12-07T17:25:33.682Z",
+  "source_url": "https://oracle.truesight.me/",
+  "payload": {
+    "hexagrams": [
+      {
+        "number": 49,
+        "name": "Ko / Revolution",
+        "changing_lines": [
+          3
+        ],
+        "relates_to": 17,
+        "relates_to_name": "Sui / Following"
+      }
+    ],
+    "advisory_summary": "Morning oracle grounding session.",
+    "qmdj_card": "Cast 12/7/2026, 10:25:33 AM?? ?? ? ??? ??4??? ?? ?? ?? ???? ?? @ ??? ?? @ ??? 8",
+    "total_minutes": 15,
+    "mood": "reflective"
+  },
+  "raw_payload_json": "{\r\n    \"hexagrams\": [\r\n      {\r\n        \"number\": 49,\r\n        \"name\": \"Ko / Revolution\",\r\n        \"changing_lines\": [\r\n          3\r\n        ],\r\n        \"relates_to\": 17,\r\n        \"relates_to_name\": \"Sui / Following\"\r\n      }\r\n    ],\r\n    \"advisory_summary\": \"Morning oracle grounding session.\",\r\n    \"qmdj_card\": \"Cast 12/7/2026, 10:25:33 AM?? ?? ? ??? ??4??? ?? ?? ?? ???? ?? @ ??? ?? @ ??? 8\",\r\n    \"total_minutes\": 15,\r\n    \"mood\": \"reflective\"\r\n  }",
+  "digital_signature": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA0sfJ5LymHHnpZRvzmaW183mO0Mj+RNMSDgPsw/1PdJUFHm5QS2n8lVJwALHnPcc9HIupyX99SYooWKlmQFLj+D5HK2aXEMu0PnbKFTEA9NDB3k+SszGYHIwf4M/0bd1uxX602ynprq237HdCxOzcbYjgAKWefEpeOEZxC009PSjIMgUEGf6q6tOgOZpzopCu4FBOL5uu/3vgg4VYANA3Sp2dqLu+WOQlULRsBlQ2kTqE2hpKQpzzhXFcqlE8X1VCo+0FXqjUfx+tgKWlWg7mZkUPaLLopTcdLfxv7tG5AyAw0++HqKqZTgMvHx7B+Ug6JKnumBoYCRucuSyWtA1q5wIDAQAB",
+  "request_transaction_id": "sfWduN8XEdTNLq2vV9ph6Ft81yxWEML5rUxanoCylEClt+HVGOaErrrm2HMS34rRPK+6Q0AiTo7NSXXqppygdstHTRLKbXXKIvO0CI8M1g6Vgv2U9qpsdNiILfoga9xqZkgVp5km2FfCYSuShYPh8J9fwg6jyZTzwh0SeiX4u8niFCZcQoFcambRjaBU98fIOfKFnR8f+ddyzvf/n2/rZGE2Yn4y/LJw+dcRTWxVDXBJh/9hzIijrfCzJkkn7d6beiozVxY1Z++MoRbtxM/DctJjBnW65ZvK67VoI0L632P6QZHQtEJrV/B8g6W9MwM9GB5w9Bwvi9cvkQre+iJaTQ==",
+  "intake": {
+    "telegram_update_id": "Edgar_20261207172535_218",
+    "telegram_message_id": "Edgar_20261207172535_217",
+    "processed_at": "2026-12-07T17:27:23.028Z"
+  }
+}

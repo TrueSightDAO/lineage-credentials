@@ -1,14 +1,15 @@
 # pk-a4Fr_lmgUj1v
 
-*Practitioner · TrueSight DAO Credential Profile · generated 2026-12-08T15:47:58Z*
+*Practitioner · TrueSight DAO Credential Profile · generated 2026-12-08T23:37:50Z*
 
 ## Capoeira — Tribo Bahia Mirim
 
-- Practice sessions logged: **6**
-- Total practice time: **128 minutes**
+- Practice sessions logged: **7**
+- Total practice time: **134 minutes**
 - Lineage root: Bico Duro
 
 ### Recent sessions
+- **2026-12-08T23:31:36.477Z** — roda (6 min) — [programs/capoeira-tribo-mirim/pk-a4Fr_lmgUj1v/practice/2026-12-08T233136477Z-i7XJX8KjCf.json](https://github.com/TrueSightDAO/lineage-credentials/blob/main/programs/capoeira-tribo-mirim/pk-a4Fr_lmgUj1v/practice/2026-12-08T233136477Z-i7XJX8KjCf.json)
 - **2026-11-28T23:20:28.098Z** — roda (16 min) — [programs/capoeira-tribo-mirim/pk-a4Fr_lmgUj1v/practice/2026-11-28T232028098Z-UJ8jVnuYFa.json](https://github.com/TrueSightDAO/lineage-credentials/blob/main/programs/capoeira-tribo-mirim/pk-a4Fr_lmgUj1v/practice/2026-11-28T232028098Z-UJ8jVnuYFa.json)
 - **2026-11-18T03:10:52.261Z** — roda (21 min) — [programs/capoeira-tribo-mirim/pk-a4Fr_lmgUj1v/practice/2026-11-18T031052261Z-fdx2E4c7w2.json](https://github.com/TrueSightDAO/lineage-credentials/blob/main/programs/capoeira-tribo-mirim/pk-a4Fr_lmgUj1v/practice/2026-11-18T031052261Z-fdx2E4c7w2.json)
 - **2026-11-13T23:46:32.914Z** — roda (19 min) — [programs/capoeira-tribo-mirim/pk-a4Fr_lmgUj1v/practice/2026-11-13T234632914Z-eWO7gBZ5FO.json](https://github.com/TrueSightDAO/lineage-credentials/blob/main/programs/capoeira-tribo-mirim/pk-a4Fr_lmgUj1v/practice/2026-11-13T234632914Z-eWO7gBZ5FO.json)

@@ -1,6 +1,6 @@
 # Jessica Jae Liu
 
-*DAO Contributor · TrueSight DAO Credential Profile · generated 2026-12-10T14:47:59Z*
+*DAO Contributor · TrueSight DAO Credential Profile · generated 2026-12-10T21:38:14Z*
 
 Jessica Jae Liu made one contribution to the TrueSight DAO on May 19, 2021.
 

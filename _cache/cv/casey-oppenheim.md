@@ -1,6 +1,6 @@
 # Casey Oppenheim
 
-*DAO Contributor · TrueSight DAO Credential Profile · generated 2026-12-14T01:28:16Z*
+*DAO Contributor · TrueSight DAO Credential Profile · generated 2026-12-14T03:25:57Z*
 
 Casey Oppenheim made one contribution to the TrueSight DAO.
 

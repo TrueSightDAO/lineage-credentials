@@ -1,6 +1,6 @@
 # Annelaure Vuillermoz
 
-*DAO Contributor · TrueSight DAO Credential Profile · generated 2026-12-14T01:28:16Z*
+*DAO Contributor · TrueSight DAO Credential Profile · generated 2026-12-14T03:25:57Z*
 
 Annelaure Vuillermoz made two contributions to the TrueSight DAO on December 8, 2021.
 

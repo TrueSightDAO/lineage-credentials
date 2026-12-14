@@ -1,6 +1,6 @@
 # Christina Yu
 
-*DAO Contributor · TrueSight DAO Credential Profile · generated 2026-12-14T16:18:29Z*
+*DAO Contributor · TrueSight DAO Credential Profile · generated 2026-12-14T16:36:08Z*
 
 Christina Yu made two contributions to the DAO between December 2021 and January 2022.
 

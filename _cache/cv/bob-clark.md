@@ -1,6 +1,6 @@
 # Bob Clark
 
-*DAO Contributor · TrueSight DAO Credential Profile · generated 2026-12-15T14:11:17Z*
+*DAO Contributor · TrueSight DAO Credential Profile · generated 2026-12-15T15:08:05Z*
 
 Bob Clark made one contribution to the TrueSight DAO.
 

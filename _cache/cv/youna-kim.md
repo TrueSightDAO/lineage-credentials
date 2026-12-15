@@ -1,6 +1,6 @@
 # Youna Kim
 
-*DAO Contributor · TrueSight DAO Credential Profile · generated 2026-12-14T23:37:58Z*
+*DAO Contributor · TrueSight DAO Credential Profile · generated 2026-12-15T00:49:02Z*
 
 Youna Kim contributed to TrueSight DAO with four entries from December 2021 to December 2023. Her work centered on marketing in the Build Game, where she oversaw an entire marketing messaging campaign, and included one instance of human effort logged at 100 TDG per hour.
 

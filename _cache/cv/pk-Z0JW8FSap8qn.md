@@ -1,6 +1,6 @@
 # pk-Z0JW8FSap8qn
 
-*Practitioner · TrueSight DAO Credential Profile · generated 2026-12-20T22:58:04Z*
+*Practitioner · TrueSight DAO Credential Profile · generated 2026-12-21T03:09:27Z*
 
 ## TrueSight Grounding — Morning Oracle
 

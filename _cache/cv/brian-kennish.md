@@ -1,6 +1,6 @@
 # Brian Kennish
 
-*DAO Contributor · TrueSight DAO Credential Profile · generated 2026-12-21T11:22:19Z*
+*DAO Contributor · TrueSight DAO Credential Profile · generated 2026-12-21T15:58:02Z*
 
 Brian Kennish made two contributions to the TrueSight DAO on a single day in December 2021.
 

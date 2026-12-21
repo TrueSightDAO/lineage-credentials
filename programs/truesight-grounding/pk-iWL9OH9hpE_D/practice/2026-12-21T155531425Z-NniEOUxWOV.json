@@ -1,0 +1,30 @@
+{
+  "program": "truesight-grounding",
+  "practice_type": "oracle-consultation",
+  "practitioner_public_key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA0sfJ5LymHHnpZRvzmaW183mO0Mj+RNMSDgPsw/1PdJUFHm5QS2n8lVJwALHnPcc9HIupyX99SYooWKlmQFLj+D5HK2aXEMu0PnbKFTEA9NDB3k+SszGYHIwf4M/0bd1uxX602ynprq237HdCxOzcbYjgAKWefEpeOEZxC009PSjIMgUEGf6q6tOgOZpzopCu4FBOL5uu/3vgg4VYANA3Sp2dqLu+WOQlULRsBlQ2kTqE2hpKQpzzhXFcqlE8X1VCo+0FXqjUfx+tgKWlWg7mZkUPaLLopTcdLfxv7tG5AyAw0++HqKqZTgMvHx7B+Ug6JKnumBoYCRucuSyWtA1q5wIDAQAB",
+  "practitioner_name": "",
+  "slug": "pk-iWL9OH9hpE_D",
+  "captured_at": "2026-12-21T15:55:31.425Z",
+  "source_url": "https://oracle.truesight.me/",
+  "payload": {
+    "hexagrams": [
+      {
+        "number": 32,
+        "name": "Heng / Duration",
+        "changing_lines": []
+      }
+    ],
+    "advisory_summary": "1) Reading synthesisHexagram 32, Duration, symbolizes steady perseverance and long-term success through consistent effort, urging the DAO to maintain reliable processes amid ongoing operations. In this context, it reinforces focusing on enduring structures like ledger updates and automation pipelines to build momentum, ensuring progress without disruption, as recent tokenomics and Beer Hall activities demonstrate foundational stability.2) DAO priorities todayAdvance tokenomics automation, such a",
+    "qmdj_card": "Cast 12/21/2026, 8:55:30 AM?? ?? ? ??? ??1??? ?? ?? ?? ???? ?? @ ??? ?? @ ??? 6",
+    "total_minutes": 15,
+    "mood": "reflective"
+  },
+  "raw_payload_json": "{\r\n    \"hexagrams\": [\r\n      {\r\n        \"number\": 32,\r\n        \"name\": \"Heng / Duration\",\r\n        \"changing_lines\": []\r\n      }\r\n    ],\r\n    \"advisory_summary\": \"1) Reading synthesisHexagram 32, Duration, symbolizes steady perseverance and long-term success through consistent effort, urging the DAO to maintain reliable processes amid ongoing operations. In this context, it reinforces focusing on enduring structures like ledger updates and automation pipelines to build momentum, ensuring progress without disruption, as recent tokenomics and Beer Hall activities demonstrate foundational stability.2) DAO priorities todayAdvance tokenomics automation, such a\",\r\n    \"qmdj_card\": \"Cast 12/21/2026, 8:55:30 AM?? ?? ? ??? ??1??? ?? ?? ?? ???? ?? @ ??? ?? @ ??? 6\",\r\n    \"total_minutes\": 15,\r\n    \"mood\": \"reflective\"\r\n  }",
+  "digital_signature": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA0sfJ5LymHHnpZRvzmaW183mO0Mj+RNMSDgPsw/1PdJUFHm5QS2n8lVJwALHnPcc9HIupyX99SYooWKlmQFLj+D5HK2aXEMu0PnbKFTEA9NDB3k+SszGYHIwf4M/0bd1uxX602ynprq237HdCxOzcbYjgAKWefEpeOEZxC009PSjIMgUEGf6q6tOgOZpzopCu4FBOL5uu/3vgg4VYANA3Sp2dqLu+WOQlULRsBlQ2kTqE2hpKQpzzhXFcqlE8X1VCo+0FXqjUfx+tgKWlWg7mZkUPaLLopTcdLfxv7tG5AyAw0++HqKqZTgMvHx7B+Ug6JKnumBoYCRucuSyWtA1q5wIDAQAB",
+  "request_transaction_id": "NniEOUxWOVEbleLvONHtpzcknSh7xaIaaQ1E+0gtL5OYS0OBR1XbkSyX6dsM/poXeQxkZSbf1qMYTgGvxX4AN3b1cKRroyyXmAv/HTlw+bxzj4OPtKd3jmLSgjnnBa0hUVFjrRkw1W0F4i3oBkqOBoFlf7gdPp3LBNCQrimIWUyi8uQWW+lhep6wValcafqizn1QUQwGgVIkpFj0tBnnwsX5IFNpCzmkwhFkONqHgyoVDs+sB08TNLpojZdXfW3vGmgNO79aHg0dsgd7HZPS9w7NZOpwzjpQlF3u3Nw0u5lnzBAqGe1biapQ5897AD/5x4H1gy+rHrt6EWpCgoWzDw==",
+  "intake": {
+    "telegram_update_id": "Edgar_20261221155533_002",
+    "telegram_message_id": "Edgar_20261221155533_001",
+    "processed_at": "2026-12-21T15:57:26.478Z"
+  }
+}

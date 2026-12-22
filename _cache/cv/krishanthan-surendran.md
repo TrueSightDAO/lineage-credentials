@@ -1,6 +1,6 @@
 # Krishanthan Surendran
 
-*DAO Contributor · TrueSight DAO Credential Profile · generated 2026-12-22T10:55:12Z*
+*DAO Contributor · TrueSight DAO Credential Profile · generated 2026-12-22T16:58:06Z*
 
 Krishanthan Surendran made two contributions to the TrueSight DAO on a single day in January 2022.
 

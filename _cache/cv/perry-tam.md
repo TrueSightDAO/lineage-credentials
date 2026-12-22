@@ -1,6 +1,6 @@
 # Perry Tam
 
-*DAO Contributor · TrueSight DAO Credential Profile · generated 2026-12-22T04:39:49Z*
+*DAO Contributor · TrueSight DAO Credential Profile · generated 2026-12-22T10:55:12Z*
 
 Perry Tam made three contributions to the TrueSight DAO on a single day in December 2021.
 

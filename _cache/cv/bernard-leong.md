@@ -1,6 +1,6 @@
 # Bernard Leong
 
-*DAO Contributor · TrueSight DAO Credential Profile · generated 2026-12-23T08:01:35Z*
+*DAO Contributor · TrueSight DAO Credential Profile · generated 2026-12-23T16:56:49Z*
 
 Bernard Leong made 7 contributions to the TrueSight DAO between January 29 and February 1, 2022. His activity was concentrated in a short period at the DAO's early stage.
 

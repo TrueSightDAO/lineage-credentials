@@ -1,6 +1,6 @@
 # Michael Lim
 
-*DAO Contributor · TrueSight DAO Credential Profile · generated 2026-12-24T04:08:28Z*
+*DAO Contributor · TrueSight DAO Credential Profile · generated 2026-12-24T10:12:15Z*
 
 Michael Lim made one contribution to the TrueSight DAO on February 6, 2022.
 

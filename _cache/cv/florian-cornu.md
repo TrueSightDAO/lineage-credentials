@@ -1,6 +1,6 @@
 # Florian Cornu
 
-*DAO Contributor · TrueSight DAO Credential Profile · generated 2026-12-24T15:46:55Z*
+*DAO Contributor · TrueSight DAO Credential Profile · generated 2026-12-24T17:47:59Z*
 
 Florian Cornu made one contribution to the TrueSight DAO on March 5, 2022.
 

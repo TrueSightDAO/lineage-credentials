@@ -1,6 +1,6 @@
 # Anna Nguyenova
 
-*DAO Contributor · TrueSight DAO Credential Profile · generated 2026-12-24T12:57:38Z*
+*DAO Contributor · TrueSight DAO Credential Profile · generated 2026-12-24T15:46:55Z*
 
 Anna Nguyenova made two contributions to the TrueSight DAO on a single day in February 2022.
 

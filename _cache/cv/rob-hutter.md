@@ -1,6 +1,6 @@
 # Rob Hutter
 
-*DAO Contributor · TrueSight DAO Credential Profile · generated 2026-12-26T03:51:18Z*
+*DAO Contributor · TrueSight DAO Credential Profile · generated 2026-12-26T06:50:02Z*
 
 Rob Hutter made two contributions to the DAO in April 2021.
 

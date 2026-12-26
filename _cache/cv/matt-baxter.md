@@ -1,6 +1,6 @@
 # Matt Baxter
 
-*DAO Contributor · TrueSight DAO Credential Profile · generated 2026-12-26T10:44:18Z*
+*DAO Contributor · TrueSight DAO Credential Profile · generated 2026-12-26T14:44:29Z*
 
 Matt Baxter made three contributions to the TrueSight DAO on March 20, 2022.
 

@@ -1,6 +1,6 @@
 # Jeremy Chong
 
-*DAO Contributor · TrueSight DAO Credential Profile · generated 2026-12-27T15:03:32Z*
+*DAO Contributor · TrueSight DAO Credential Profile · generated 2026-12-27T17:17:57Z*
 
 Jeremy Chong made one contribution to the TrueSight DAO on March 16, 2022.
 

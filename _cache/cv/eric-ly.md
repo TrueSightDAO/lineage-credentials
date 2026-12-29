@@ -1,6 +1,6 @@
 # Eric Ly
 
-*DAO Contributor · TrueSight DAO Credential Profile · generated 2026-12-29T14:13:36Z*
+*DAO Contributor · TrueSight DAO Credential Profile · generated 2026-12-29T19:07:53Z*
 
 Eric Ly made one contribution to the TrueSight DAO on January 13, 2022.
 

@@ -3,7 +3,7 @@
   "display_name": "pk-iWL9OH9hpE_D",
   "pk_hash": "pk-iWL9OH9hpE_D",
   "identity": {},
-  "generated_at": "2026-12-29T14:13:36Z",
+  "generated_at": "2026-12-29T19:07:53Z",
   "has_elective_records": true,
   "has_dao_contributions": false,
   "programs": {
@@ -14,9 +14,44 @@
         "https://oracle.truesight.me/draw.html"
       ],
       "program_modes": [],
-      "practice_count": 169,
+      "practice_count": 170,
       "total_practice_minutes": 0,
       "recent_events": [
+        {
+          "program": "truesight-grounding",
+          "practice_type": "oracle-consultation",
+          "practitioner_public_key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA0sfJ5LymHHnpZRvzmaW183mO0Mj+RNMSDgPsw/1PdJUFHm5QS2n8lVJwALHnPcc9HIupyX99SYooWKlmQFLj+D5HK2aXEMu0PnbKFTEA9NDB3k+SszGYHIwf4M/0bd1uxX602ynprq237HdCxOzcbYjgAKWefEpeOEZxC009PSjIMgUEGf6q6tOgOZpzopCu4FBOL5uu/3vgg4VYANA3Sp2dqLu+WOQlULRsBlQ2kTqE2hpKQpzzhXFcqlE8X1VCo+0FXqjUfx+tgKWlWg7mZkUPaLLopTcdLfxv7tG5AyAw0++HqKqZTgMvHx7B+Ug6JKnumBoYCRucuSyWtA1q5wIDAQAB",
+          "practitioner_name": "",
+          "slug": "pk-iWL9OH9hpE_D",
+          "captured_at": "2026-12-29T19:03:25.239Z",
+          "source_url": "https://oracle.truesight.me/",
+          "payload": {
+            "hexagrams": [
+              {
+                "number": 12,
+                "name": "P'i / Standstill",
+                "changing_lines": [
+                  6
+                ],
+                "relates_to": 45,
+                "relates_to_name": "Ts'ui / Gathering Together"
+              }
+            ],
+            "advisory_summary": "Morning oracle grounding session.",
+            "qmdj_card": "Cast 12/29/2026, 12:03:24 PM?? ?? ? ??? ??7??? ?? ?? ?? ???? ?? @ ??? ?? @ ??? 2",
+            "total_minutes": 15,
+            "mood": "reflective"
+          },
+          "raw_payload_json": "{\r\n    \"hexagrams\": [\r\n      {\r\n        \"number\": 12,\r\n        \"name\": \"P'i / Standstill\",\r\n        \"changing_lines\": [\r\n          6\r\n        ],\r\n        \"relates_to\": 45,\r\n        \"relates_to_name\": \"Ts'ui / Gathering Together\"\r\n      }\r\n    ],\r\n    \"advisory_summary\": \"Morning oracle grounding session.\",\r\n    \"qmdj_card\": \"Cast 12/29/2026, 12:03:24 PM?? ?? ? ??? ??7??? ?? ?? ?? ???? ?? @ ??? ?? @ ??? 2\",\r\n    \"total_minutes\": 15,\r\n    \"mood\": \"reflective\"\r\n  }",
+          "digital_signature": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA0sfJ5LymHHnpZRvzmaW183mO0Mj+RNMSDgPsw/1PdJUFHm5QS2n8lVJwALHnPcc9HIupyX99SYooWKlmQFLj+D5HK2aXEMu0PnbKFTEA9NDB3k+SszGYHIwf4M/0bd1uxX602ynprq237HdCxOzcbYjgAKWefEpeOEZxC009PSjIMgUEGf6q6tOgOZpzopCu4FBOL5uu/3vgg4VYANA3Sp2dqLu+WOQlULRsBlQ2kTqE2hpKQpzzhXFcqlE8X1VCo+0FXqjUfx+tgKWlWg7mZkUPaLLopTcdLfxv7tG5AyAw0++HqKqZTgMvHx7B+Ug6JKnumBoYCRucuSyWtA1q5wIDAQAB",
+          "request_transaction_id": "h94Flz9qIkfGt/FNnA843ndCKQCTSDSXmR0qq2/FWTqIoi2U6cMRYFLiRqNP9zSsOH7EZz2Uj9pwYhJAgvqlBc+O+V5zxGl+kHfQmEdl0tbVCgxRKDTBEmN7LrHX5PyokjZwv+/6akcjxCBC8oQ5Sb9Q+HjZaak5S64NygyT0hGCyjXcBPqy57Q9FGaQP/rltELT1wuG4gI9r14HOiyKqnREIaimqiIG2QIT+oQKLCw0iSgHX6PcVMZOYin+LLbFGQupuLaVCd8GaV5jxVdwvGo36wxHOwGOdc/7vpi14xuPgsw7UDm9yUttJAr+AJkcCA5sODAG1Qu+RE80sHNKOg==",
+          "intake": {
+            "telegram_update_id": "Edgar_20261229190326_008",
+            "telegram_message_id": "Edgar_20261229190326_007",
+            "processed_at": "2026-12-29T19:07:25.018Z"
+          },
+          "_path": "programs/truesight-grounding/pk-iWL9OH9hpE_D/practice/2026-12-29T190325239Z-h94Flz9qIk.json"
+        },
         {
           "program": "truesight-grounding",
           "practice_type": "oracle-consultation",
@@ -679,41 +714,6 @@
             "processed_at": "2026-12-10T14:47:25.205Z"
           },
           "_path": "programs/truesight-grounding/pk-iWL9OH9hpE_D/practice/2026-12-10T144244986Z-A4xT0uO1ry.json"
-        },
-        {
-          "program": "truesight-grounding",
-          "practice_type": "oracle-consultation",
-          "practitioner_public_key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA0sfJ5LymHHnpZRvzmaW183mO0Mj+RNMSDgPsw/1PdJUFHm5QS2n8lVJwALHnPcc9HIupyX99SYooWKlmQFLj+D5HK2aXEMu0PnbKFTEA9NDB3k+SszGYHIwf4M/0bd1uxX602ynprq237HdCxOzcbYjgAKWefEpeOEZxC009PSjIMgUEGf6q6tOgOZpzopCu4FBOL5uu/3vgg4VYANA3Sp2dqLu+WOQlULRsBlQ2kTqE2hpKQpzzhXFcqlE8X1VCo+0FXqjUfx+tgKWlWg7mZkUPaLLopTcdLfxv7tG5AyAw0++HqKqZTgMvHx7B+Ug6JKnumBoYCRucuSyWtA1q5wIDAQAB",
-          "practitioner_name": "",
-          "slug": "pk-iWL9OH9hpE_D",
-          "captured_at": "2026-12-08T15:42:49.446Z",
-          "source_url": "https://oracle.truesight.me/",
-          "payload": {
-            "hexagrams": [
-              {
-                "number": 5,
-                "name": "Hs? / Waiting",
-                "changing_lines": [
-                  1
-                ],
-                "relates_to": 48,
-                "relates_to_name": "Ching / The Well"
-              }
-            ],
-            "advisory_summary": "Morning oracle grounding session.",
-            "qmdj_card": "Cast 12/8/2026, 8:42:48 AM?? ?? ? ??? ??4??? ?? ?? ?? ???? ?? @ ??? ?? @ ??? 0",
-            "total_minutes": 15,
-            "mood": "reflective"
-          },
-          "raw_payload_json": "{\r\n    \"hexagrams\": [\r\n      {\r\n        \"number\": 5,\r\n        \"name\": \"Hs? / Waiting\",\r\n        \"changing_lines\": [\r\n          1\r\n        ],\r\n        \"relates_to\": 48,\r\n        \"relates_to_name\": \"Ching / The Well\"\r\n      }\r\n    ],\r\n    \"advisory_summary\": \"Morning oracle grounding session.\",\r\n    \"qmdj_card\": \"Cast 12/8/2026, 8:42:48 AM?? ?? ? ??? ??4??? ?? ?? ?? ???? ?? @ ??? ?? @ ??? 0\",\r\n    \"total_minutes\": 15,\r\n    \"mood\": \"reflective\"\r\n  }",
-          "digital_signature": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA0sfJ5LymHHnpZRvzmaW183mO0Mj+RNMSDgPsw/1PdJUFHm5QS2n8lVJwALHnPcc9HIupyX99SYooWKlmQFLj+D5HK2aXEMu0PnbKFTEA9NDB3k+SszGYHIwf4M/0bd1uxX602ynprq237HdCxOzcbYjgAKWefEpeOEZxC009PSjIMgUEGf6q6tOgOZpzopCu4FBOL5uu/3vgg4VYANA3Sp2dqLu+WOQlULRsBlQ2kTqE2hpKQpzzhXFcqlE8X1VCo+0FXqjUfx+tgKWlWg7mZkUPaLLopTcdLfxv7tG5AyAw0++HqKqZTgMvHx7B+Ug6JKnumBoYCRucuSyWtA1q5wIDAQAB",
-          "request_transaction_id": "Z9o0POGelPMdctDiEJ/N9yBp0z0S9zl7AHxbunBfLheU9te2pMMyR0I4oNKTwc4N0tIyQs5v8Hf4xe7BC0GT3/VPGmmlvyJa2fJArvTGvGu0/ExF3DA70NmM/fOgSHa+cMfsRTzWk56R41G1eyDMwldQlojMP7QnLn1g/ySPyvVjT/qx1ujGNSIa4GLO/ief+4a4+ngB2fIpphyM8Mv8NauKl02jFe2lM+I1OzVCWHnCSBmatUA2dOU9bM9S/Xp2xIsPKsFgGQJ5gP0EyaItoYx8NGaHWnWz7RTdbGOZFjAbnsrv6cVQldX2og/o332p4sLs3aGxtjhlO77fPqGXqQ==",
-          "intake": {
-            "telegram_update_id": "Edgar_20261208154251_402",
-            "telegram_message_id": "Edgar_20261208154251_401",
-            "processed_at": "2026-12-08T15:47:28.118Z"
-          },
-          "_path": "programs/truesight-grounding/pk-iWL9OH9hpE_D/practice/2026-12-08T154249446Z-Z9o0POGelP.json"
         }
       ],
       "sunmint_event_count": 0,

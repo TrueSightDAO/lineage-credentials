@@ -1,6 +1,6 @@
 # James Harvey
 
-*DAO Contributor · TrueSight DAO Credential Profile · generated 2026-12-31T03:26:23Z*
+*DAO Contributor · TrueSight DAO Credential Profile · generated 2026-12-31T08:47:48Z*
 
 James Harvey made one contribution to the TrueSight DAO on December 18, 2021.
 

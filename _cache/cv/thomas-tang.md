@@ -1,6 +1,6 @@
 # Thomas Tang
 
-*DAO Contributor · TrueSight DAO Credential Profile · generated 2027-01-01T04:39:44Z*
+*DAO Contributor · TrueSight DAO Credential Profile · generated 2027-01-01T14:11:03Z*
 
 Thomas Tang made 7 contributions to the TrueSight DAO over a short active period from February 20 to 27, 2022.
 

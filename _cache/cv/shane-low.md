@@ -1,6 +1,6 @@
 # Shane Low
 
-*DAO Contributor · TrueSight DAO Credential Profile · generated 2027-01-01T04:39:44Z*
+*DAO Contributor · TrueSight DAO Credential Profile · generated 2027-01-01T14:11:03Z*
 
 Shane Low made one contribution to the TrueSight DAO on January 3, 2021.
 

@@ -1,6 +1,6 @@
 # Neil Bergert
 
-*DAO Contributor · TrueSight DAO Credential Profile · generated 2027-01-01T04:39:44Z*
+*DAO Contributor · TrueSight DAO Credential Profile · generated 2027-01-01T14:11:03Z*
 
 Neil Bergert made two contributions to TrueSight DAO in August 2022, both in the Build Game - Strategy category where he suggested an idea without proposed implementation details.
 

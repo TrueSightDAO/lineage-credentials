@@ -1,6 +1,6 @@
 # Samuel Lambert
 
-*DAO Contributor · TrueSight DAO Credential Profile · generated 2027-01-01T04:39:44Z*
+*DAO Contributor · TrueSight DAO Credential Profile · generated 2027-01-01T14:11:03Z*
 
 Samuel Lambert made one contribution to the TrueSight DAO on September 17, 2021.
 

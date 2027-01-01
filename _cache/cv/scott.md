@@ -1,6 +1,6 @@
 # Scott
 
-*DAO Contributor · TrueSight DAO Credential Profile · generated 2027-01-01T03:25:58Z*
+*DAO Contributor · TrueSight DAO Credential Profile · generated 2027-01-01T04:39:44Z*
 
 Scott made one contribution to the TrueSight DAO on March 12, 2022.
 

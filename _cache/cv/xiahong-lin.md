@@ -1,6 +1,6 @@
 # XiaHong Lin
 
-*DAO Contributor · TrueSight DAO Credential Profile · generated 2027-01-01T14:11:03Z*
+*DAO Contributor · TrueSight DAO Credential Profile · generated 2027-01-01T18:27:56Z*
 
 XiaHong Lin made one contribution to the TrueSight DAO on August 31, 2021.
 

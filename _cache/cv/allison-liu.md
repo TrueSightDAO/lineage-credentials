@@ -1,6 +1,6 @@
 # Allison Liu
 
-*DAO Contributor · TrueSight DAO Credential Profile · generated 2027-01-02T17:18:28Z*
+*DAO Contributor · TrueSight DAO Credential Profile · generated 2027-01-02T17:41:24Z*
 
 Allison Liu made three contributions to the DAO between September 2018 and August 2021.
 

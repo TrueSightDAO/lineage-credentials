@@ -1,6 +1,6 @@
 # Mimrah Mahmood
 
-*DAO Contributor · TrueSight DAO Credential Profile · generated 2027-01-02T17:18:28Z*
+*DAO Contributor · TrueSight DAO Credential Profile · generated 2027-01-02T17:41:24Z*
 
 Mimrah Mahmood made one contribution to the TrueSight DAO on February 28, 2022.
 
